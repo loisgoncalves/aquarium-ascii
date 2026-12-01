@@ -3,7 +3,16 @@
 Aquarium animé en caractères colorés, pour décorer un écran ou une télé (Windows, Python + pygame-ce).
 Une version Android TV se trouve dans [`android-tv/`](android-tv/LISEZMOI.md).
 
-## Installation
+| Le jour | La nuit |
+|---|---|
+| ![L'aquarium le jour : vagues, rayons de soleil, coffre ouvert et plongeur](docs/images/jour.png) | ![L'aquarium la nuit : poissons-lanternes, baudroie, coraux lumineux et plongeur à la lampe](docs/images/nuit.png) |
+
+## Téléchargement
+
+Les fichiers prêts à l'emploi sont dans les [Releases](https://github.com/loisgoncalves/aquarium-ascii/releases/latest) :
+`Aquarium.exe` (Windows), `Aquarium.scr` (écran de veille) et `Aquarium-AndroidTV.apk`.
+
+## Installation depuis le code
 
 Avec Python 3.13 installé, dans PowerShell :
 
@@ -60,6 +69,17 @@ Pour le lancer sans construire l'exe : `python -m pip install -r requirements.tx
 - **Coraux et anémones** : colorés le jour, ils luisent doucement la nuit.
 - **Algues phosphorescentes** : sur certaines, une onde de lumière remonte la tige de temps en temps.
 - **Lampes** : le faisceau du plongeur, le projecteur et les hublots du sous-marin, les méduses, le coffre ouvert qui jette une lueur dorée, le plancton qui scintille.
+
+## En images
+
+| | |
+|---|---|
+| ![La baudroie allume sa lanterne : le poisson curieux sursaute](docs/images/baudroie.png) | ![Un banc de poissons-lanternes passe au-dessus de la baudroie](docs/images/poissons-lanternes.png) |
+| *La baudroie fait un éclair : le curieux s'enfuit (« ! »).* | *Un banc de poissons-lanternes, la nuit.* |
+| ![Un plongeur explore à la lampe, la nuit](docs/images/plongeur-nuit.png) | ![Un plongeur ouvre le coffre au trésor](docs/images/plongeur-coffre.png) |
+| *Un plongeur explore à la lampe.* | *Le plongeur ouvre le coffre ; les poissons accourent.* |
+| ![Un plongeur saute dans l'eau](docs/images/plongeon.png) | |
+| *Le plongeon, avec ses éclaboussures.* | |
 
 ## Écran de veille Windows
 
