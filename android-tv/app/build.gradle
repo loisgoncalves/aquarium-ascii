@@ -1,0 +1,43 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'fr.aquarium.tv'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'fr.aquarium.tv'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+
+    buildTypes {
+        release {
+            // R8 réduit le code : une appli de quelques dizaines de Ko.
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt')
+            // Installée par ADB, jamais publiée : signée avec la clé de débogage.
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    testOptions {
+        unitTests.all {
+            testLogging { events 'passed', 'failed'; showStandardStreams = true }
+        }
+    }
+}
+
+dependencies {
+    // Tests sur le PC seulement (jamais dans l'appli).
+    testImplementation 'junit:junit:4.13.2'
+}

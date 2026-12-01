@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# PyInstaller (l'exe se reconstruit avec build.ps1)
+build/
+dist/
+
+# Android
+android-tv/.gradle/
+android-tv/build/
+android-tv/app/build/
+android-tv/local.properties
+android-tv/.idea/
+*.apk
+*.jks
+*.keystore
+
+# Divers
+.claude/
+*.log
+Thumbs.db
